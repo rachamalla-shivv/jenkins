@@ -1,9 +1,5 @@
 pipeline {
-    agent {
-         node {
-            label 'AGENT-01'
-         }
-    }    
+    agent  any
     stages {
         stage('Build') {
             steps {
